@@ -42,7 +42,7 @@ def trajectories():
     ax[0].legend([Line2D([], [], color=BLUE), Line2D([], [], color=ORANGE)], ['above 1/2 at the end', 'below 1/2 at the end'],
                  loc='center right', bbox_to_anchor=(1, .55), fontsize=7.5)
     out(fig, 'trajectories')
-from numba import njit
+from model import njit
 @njit
 def one_path(p, lam, t, seed):
     np.random.seed(seed); return model._path(p, lam, 0., t, np.zeros((64, 3)))

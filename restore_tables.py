@@ -3,9 +3,9 @@ from zipfile import ZipFile
 from pathlib import Path
 def restore():
     base=Path(__file__).resolve().parent
-    archive=base/'qubit-branch-switching-1.0.1.zip'
+    archive=base/'qubit-branch-switching-1.1.0.zip'
     if not archive.exists():
-        if (base/'results'/'peaks.csv').exists(): return
+        if (base/'results'/'delay_profile.csv').exists(): return
         raise FileNotFoundError('Extract the release archive including its results folder.')
     dest=base/'results'
     dest.mkdir(exist_ok=True)
