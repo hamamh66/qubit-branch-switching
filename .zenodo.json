@@ -1,0 +1,18 @@
+{
+  "title": "Rapid branch switching amplifies preparation dependence in two-state collapse \u2014 replication software",
+  "description": "Computational methods, Jupyter notebook, numerical tables and independent validation for population feedback, finite-rate switching, integrated coherence and diffusion limits. Version 1.0.1 adds table restoration and a portable diffusion profile calculation.",
+  "creators": [
+    {
+      "name": "Hamam, H."
+    }
+  ],
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "1.0.1",
+  "keywords": [
+    "quantum measurement",
+    "branch switching",
+    "Wright-Fisher diffusion",
+    "trace distance"
+  ]
+}

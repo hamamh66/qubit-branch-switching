@@ -87,9 +87,9 @@ class Diffusion:
         g = (p[1:-1]*(1 - p[1:-1]))**nu; w = (d[:-1] + d[1:])/2/g
         dg = -(1/d[:-1] + 1/d[1:]); of = 1/d[1:-1]; q = np.sqrt(w)
         self.ev, V = eigh_tridiagonal(dg/w, of/(q[:-1]*q[1:]))
-        self.L = V/q[:, None]; self.c = V.T @ (q*np.sin(self.th[1:-1])/2)
+        self.L = V/q[:, None]; self.c = np.einsum('ij,i->j',V,q*np.sin(self.th[1:-1])/2)
     def G(self, s):
-        return np.r_[0, 2*self.L @ (np.exp(self.ev*s)*self.c), 0]
+        return np.r_[0, 2*np.einsum('ij,j->i',self.L,np.exp(self.ev*s)*self.c), 0]
 def wf_series(p, s, n=80):
     """2 E b(X_s) for the diffusion with generator p(1-p) d^2/dp^2."""
     t, w = np.polynomial.legendre.leggauss(400); t = np.pi*(t + 1)/2; w = w*np.pi/2

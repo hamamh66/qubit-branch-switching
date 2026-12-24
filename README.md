@@ -34,12 +34,12 @@ Python programs that reproduce every table and figure of the article. All result
 
 Times are dimensionless (tau = 2 kappa t). Columns named `se` are one standard error.
 
-## Release 1.0.0
+## Release 1.0.1
 H. Hamam • 24 December 2026 • MIT
 https://github.com/hamamh66/qubit-branch-switching
-https://doi.org/10.5281/zenodo.25609209
 
-The complete ZIP includes the results directory. If using the individual GitHub scripts, extract the results directory from the ZIP beside the scripts, or regenerate the tables with study.py. The new checks run with:
+
+The complete ZIP includes the results directory. For a GitHub checkout run python restore_tables.py first. It copies missing CSV files from qubit-branch-switching-1.0.1.zip without overwriting local results. Use version 1.0.1 for citation. The reserved DOI in the earlier 1.0.0 archive was not registered. The new checks run with:
 
     python area.py
     python plot_area.py
