@@ -1,6 +1,8 @@
 # Rapid branch switching amplifies preparation dependence in two-state collapse
 H. Hamam, 2026. MIT license for code.
 
+[Zenodo archive for v1.0.1](https://doi.org/10.5281/zenodo.25609567) · [GitHub release](https://github.com/hamamh66/qubit-branch-switching/releases/tag/v1.0.1)
+
 Python programs that reproduce every table and figure of the article. All results are computed or simulated; no experimental data are used.
 
 ## Run
