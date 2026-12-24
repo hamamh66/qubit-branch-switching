@@ -1,6 +1,9 @@
 # Rapid branch switching amplifies preparation dependence in two-state collapse
 H. Hamam, 2026. MIT license.
 
+[Zenodo archive for version 1.1.0](https://doi.org/10.5281/zenodo.25611609) · H. Hamam (2026)
+
+
 Python programs that reproduce every table and figure of the article. All results are computed or simulated; no experimental data are used.
 
 ## Run
