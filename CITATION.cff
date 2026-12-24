@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this version of the replication software."
+title: "Rapid branch switching amplifies preparation dependence in two-state collapse — replication software"
+authors:
+  - family-names: Hamam
+    given-names: H.
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
+doi: 10.5281/zenodo.25609209
+repository-code: "https://github.com/hamamh66/qubit-branch-switching"
